@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistem Rekod Hutang Pelanggan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Sistem Rekod Hutang Pelanggan</h2>
+
+    <form id="hutangForm">
+        <input type="text" id="nama" placeholder="Nama Pelanggan" required>
+        <input type="number" id="hutang" placeholder="Jumlah Hutang (RM)" required>
+        <input type="number" id="bayar" placeholder="Jumlah Bayar (RM)" required>
+        <button type="submit">Tambah Rekod</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Jumlah Hutang (RM)</th>
+                <th>Jumlah Bayar (RM)</th>
+                <th>Baki (RM)</th>
+                <th>Tindakan</th>
+            </tr>
+        </thead>
+        <tbody id="senaraiHutang"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
